@@ -1,3 +1,10 @@
+> ⚠️ **Ce dépôt n'est plus maintenu / This repository is no longer maintained.**
+> L'analyse des sEPSC (AMPA) fait désormais partie de la suite **Manzoni–Chavis Lab EPHYS Stats** (version 2.1.0), testée automatiquement et validée sur des enregistrements réels du laboratoire.
+> sEPSC (AMPA) analysis is now part of the **Manzoni–Chavis Lab EPHYS Stats** suite (v2.1.0), with automated tests and a check on real laboratory recordings.
+> → https://github.com/OliManzoni/Manzoni_Chavis_Lab_EPHYS_Stats · https://chavis-manzoni-ephys.streamlit.app/ · DOI [10.5281/zenodo.24930271](https://doi.org/10.5281/zenodo.24930271)
+>
+> Le DOI de ce dépôt reste valable pour citer les analyses déjà publiées avec cette version. / This repository's DOI remains valid to cite analyses already published with this version.
+
 
 # 🔬 Expert sEPSC Pipeline: Kinetic Analysis & Detection
 ### *Chavis Lab | Spontaneous Electrophysiology*
@@ -518,3 +525,8 @@ L'un des défis majeurs est la détection d'événements de petite taille noyés
 
 *Developed for the Chavis Lab | 2026*
 *Biophysical Rigor and Kinetic Precision.*
+
+
+## License
+
+MIT — see [LICENSE](LICENSE).
